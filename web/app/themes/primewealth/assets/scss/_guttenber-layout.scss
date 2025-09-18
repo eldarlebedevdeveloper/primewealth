@@ -1,0 +1,240 @@
+@use 'mixins';
+
+.hero {
+  position: relative;
+  &__container {
+    position: relative;
+    z-index: 300;
+  }
+  &__content {
+    @include mixins.media-breakpoint(600px) {
+      padding-top: 50px !important;
+      padding-bottom: 50px !important;
+    }
+  }
+  &__heading {
+    @include mixins.media-breakpoint(1400px) {
+      min-width: 100%;
+    }
+    @include mixins.media-breakpoint(600px) {
+      font-size: 40px;
+      line-height: 130%;
+    }
+  }
+  &__text {
+    @include mixins.media-breakpoint(1400px) {
+      min-width: 100%;
+    }
+    @include mixins.media-breakpoint(600px) {
+      margin-top: 12px;
+      font-size: 20px;
+      line-height: 150%;
+      font-weight: 400;
+    }
+  }
+  &__button {
+    @include mixins.media-breakpoint(600px) {
+      margin-top: 12px;
+    }
+  }
+  &__form {
+    @include mixins.media-breakpoint(768px) {
+      padding-top: 0 !important;
+    }
+    .wp-block-contact-form-7-contact-form-selector {
+      @include mixins.media-breakpoint(768px) {
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      @include mixins.media-breakpoint(600px) {
+        min-width: 100%;
+      }
+      .hero-form {
+        @include mixins.media-breakpoint(600px) {
+          border-radius: 14px;
+          padding: 24px;
+        }
+      }
+      .hero-form__title {
+        @include mixins.media-breakpoint(600px) {
+          font-size: 25px;
+          line-height: 115%;
+          font-weight: 700;
+        }
+      }
+      .hero-form__row-group {
+        @include mixins.media-breakpoint(600px) {
+          flex-direction: column;
+          gap: 0;
+          margin-bottom: 0;
+        }
+      }
+
+      .hero-form__field {
+        margin-bottom: 15px;
+      }
+    }
+  }
+  &__shadow-bg {
+    &--pw-deep-indigo {
+      margin-top: 0;
+      top: 0;
+      position: absolute;
+      width: 100%;
+      max-width: 102%;
+      height: 100%;
+      clip-path: polygon(0 0, 100% 0%, 100% 79%, 0% 100%);
+      background: #2d1d67;
+      z-index: 200;
+    }
+    &--pw-magenta {
+      margin-top: 0;
+      top: 15px;
+      position: absolute;
+      width: 102%;
+      max-width: 102%;
+      height: 100%;
+      clip-path: polygon(0 0, 100% 0%, 100% 79%, 0% 100%);
+      background: #9c096d;
+      z-index: 100;
+    }
+  }
+}
+
+.news {
+  &__item-1 {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 136px !important;
+    }
+    @include mixins.media-breakpoint(600px) {
+      gap: 20px 0 !important;
+    }
+  }
+  &__item-2 {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 40px !important;
+    }
+    @include mixins.media-breakpoint(600px) {
+      gap: 20px 0 !important;
+    }
+    > div:first-child {
+      @include mixins.media-breakpoint(768px) {
+        order: 2;
+      }
+    }
+  }
+  &__item-3 {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 40px !important;
+    }
+    @include mixins.media-breakpoint(600px) {
+      gap: 20px 0 !important;
+    }
+  }
+
+  &__title {
+    @include mixins.media-breakpoint(768px) {
+      font-weight: 700 !important;
+      font-size: 32px !important;
+      line-height: 125%;
+      text-align: center;
+    }
+  }
+  &__text {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 18px;
+    }
+  }
+  &__button {
+    .wp-block-button {
+      @include mixins.media-breakpoint(768px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.benefits {
+  &__header {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 162px !important;
+    }
+  }
+  &__title {
+    @include mixins.media-breakpoint(768px) {
+      font-weight: 700 !important;
+      font-size: 32px !important;
+      line-height: 125% !important;
+    }
+  }
+  &__button {
+    .wp-block-button {
+      @include mixins.media-breakpoint(768px) {
+        width: 100%;
+      }
+    }
+  }
+  &__items {
+    flex-wrap: wrap !important;
+  }
+  &__item {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 300px;
+    @include mixins.media-breakpoint(600px) {
+      min-width: 100%;
+    }
+  }
+}
+
+.reviews {
+  &__header {
+    @include mixins.media-breakpoint(768px) {
+      margin-top: 162px !important;
+    }
+  }
+  &__title {
+    @include mixins.media-breakpoint(768px) {
+      font-weight: 700 !important;
+      font-size: 32px !important;
+      line-height: 125% !important;
+    }
+  }
+}
+
+.faq {
+  @include mixins.media-breakpoint(768px) {
+    margin-top: 162px !important;
+  }
+  &__accordion {
+    margin-top: 24px !important;
+  }
+  &__title {
+    @include mixins.media-breakpoint(768px) {
+      font-weight: 700 !important;
+      font-size: 32px !important;
+      line-height: 125% !important;
+    }
+  }
+  .kt-accordion-panel {
+    p {
+      @include mixins.media-breakpoint(768px) {
+        font-size: 16px !important;
+        font-weight: 400 !important;
+      }
+    }
+  }
+  .kt-blocks-accordion-header {
+    @include mixins.media-breakpoint(768px) {
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+    }
+  }
+  .kt-accordion-panel-inner {
+    @include mixins.media-breakpoint(768px) {
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "primewealth",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sass:compile": "sass assets/scss/main.scss assets/css/main.css",
+    "sass:watch": "sass --watch assets/scss/main.scss:assets/css/main.css",
+    "build:css": "npm run sass:compile",
+    "watch:css": "npm run sass:watch",
+    "start": "npm run watch:css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.89.2"
+  }
+}
